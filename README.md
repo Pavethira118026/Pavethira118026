@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Pavethira SK 
+# 👋 Hello, I'm Pavethira SK
 
 Welcome to my GitHub profile! I'm a Computer Science student at PSGR Krishnammal College for Women and an aspiring software developer. I enjoy working with Python and front-end development, and I'm learning to build complete web applications with back-end and cloud technologies.
 
