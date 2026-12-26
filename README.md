@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Pavethira SK
+# 👋 Hello, I'm Pavethira
 
 Welcome to my GitHub profile! I'm a Computer Science student at PSGR Krishnammal College for Women and an aspiring software developer. I enjoy working with Python and front-end development, and I'm learning to build complete web applications with back-end and cloud technologies.
 
@@ -35,9 +35,10 @@ pie showData
     title Main language of my 6 project repositories
     "PHP" : 2
     "CSS" : 1
-    "No language shown" : Python and Java
-<img width="1401" height="555" alt="image" src="https://github.com/user-attachments/assets/40b376f1-61e8-4111-8d5f-4740bea8d0d5" />
-
+    "No language shown" : 3
+  <img width="1401" height="555" alt="image" src="https://github.com/user-attachments/assets/d5e9dc07-605e-4330-b594-9a589c718cbb" />
+  
+    
 ## 🌱 I'm Currently Learning
 
 I have joined **Spotknack** to complete my project and to learn front-end, back-end and cloud development.
