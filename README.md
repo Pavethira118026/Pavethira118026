@@ -60,6 +60,7 @@ I have joined **Spotknack** to complete my project and to learn front-end, back-
 ## 📝 Latest Blog Posts
 
 - ✍️ [Introduction](https://medium.com/@skpavithara35/1-introduction-b0eef7320d7c)
+- - ✍️ [How I Built My GitHub Profile as a Student](https://medium.com/@skpavithara35/how-i-built-my-github-profile-as-a-student-7ead24aa45bf?postPublishedType=initial)
 
 ## 👯‍♀️ I'm Looking to Collaborate On
 
